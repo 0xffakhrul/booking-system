@@ -20,24 +20,24 @@ provider "registry.terraform.io/cloudflare/cloudflare" {
 }
 
 provider "registry.terraform.io/tencentcloudstack/tencentcloud" {
-  version     = "1.83.42"
+  version     = "1.83.53"
   constraints = "~> 1.83"
   hashes = [
-    "h1:IY2+g5XSo5UMOqpJ82048rXUkxr7ZKWIc5Mja99QTWA=",
-    "h1:MKzgQ3pFPAEeByZowg/g2NmPPOulxC4i7HVxgneNwxI=",
-    "zh:139912b2cdf5b696d8b618c80ae4d056932acff4752be7717851e38214ea0483",
-    "zh:1fb486d4533989ccc2879c1b08495dbea314d9b7720879fe4ed18e74e8d9a71c",
-    "zh:233b78bf977abc6cd2a32b9c5a4c8a34e31016aa14227db965c5e56cec4e169e",
-    "zh:548b934d461c98998bc7c95a81e41b74d98794a8aec5fa507ce02ed157550d9a",
-    "zh:61c9b8fab22495295c7465ea6038328892e213b49867144bedde2122ba7a0553",
-    "zh:68451381c2d02f987ccd673bae700072bf939d56ee23e2f3506847ddb02c83da",
-    "zh:6bfd1eee41b5449ec4b7e065c6e52d7016d62b524d816a1eeec3c273a09cf9f9",
-    "zh:8067a981f0ef15d32952daf70c8342f2f36db5440eb4e349be593b8b954e6da2",
-    "zh:9cda3f8fb2efadace7202e2b2bd313b8e22cc12d6b29374730ef045ac9644d64",
-    "zh:a489502d41b9d64e7abbe3d25b01d7360a9bdc54541bcfd4ab9ad39f92c6d0ca",
-    "zh:bec8e685e70cf34befcdde1e38477f331ad84987fc3745344a2ca9fee88d03c7",
-    "zh:c2e441ebea5a9e2b8728038e61241b461d4285775ba61907b7ea280fc1e0e507",
-    "zh:ccbdfed00e8422fbc5bc5e1aa715ebc802f941e43081a6dca896ac87a27658b6",
-    "zh:e4dd714f3001067da8160623ecea889ddcb81a986c0e2890524217393991f159",
+    "h1:SMK2ywGOGmLRFSkCOqIW+9ew1raW/SZqiW8H4qbtPV8=",
+    "h1:x9OAaKcUTGz+AXtAJ7hw+EZo9cUhgxf7d+cWYLfS4hc=",
+    "zh:15a0c3e48a57fdb9ff6033381f85a0c2218322fc3e15dee75777ec503556eb28",
+    "zh:25631e58bd174743ad6d7e65d6acbd06420ba5893c58e8d4db9d5394d6eef9bd",
+    "zh:26e51c7026ace19289c9af019b9830a9dcd1eaf092bf0792d7f2d2a699189175",
+    "zh:2eee22e97ba8cac65e2c0cf4fcb1d52fef989656733db740215da7a574511520",
+    "zh:403b3a08d07f9b02b53b1afbd4099eba711c6f93fb7c7414984083a92c7b3de5",
+    "zh:468d705f88b8dccdc13e92b5527b648701a82b564dbcfd7dc9b7f8c3233630d0",
+    "zh:66f5015a06fb9620cec2852953289e00e2ad2a9c1dbb23da7982f011764255b5",
+    "zh:6a890d731004ea08820e4ecd186e6e12c66f3825c4f662f62733f313e300d651",
+    "zh:85df0f4a030614fe1d70957b2f34bcd419ef27cb630c91fd0894ecb3769ec58a",
+    "zh:dcd7bb714b5047638f013ef6b163f70b0621539ebf883845da73ac9bf19647bd",
+    "zh:ecd561adbb3a1f2d62441e8341b4536a0aafd6cc5ecde2e7ba645b995c67f3a2",
+    "zh:ee0c448d20ece2584c1aed5c66d167c6c5db58470c6cae12820d29d4702a42ff",
+    "zh:f447ceeac9ff748c5b4978d2472ae64bc9eed921dd34282f0dc2b77a32fb08c5",
+    "zh:fec0ab0d928b989ab3081f1b553463064feb297366382efd8cbdaafbea04c0db",
   ]
 }
